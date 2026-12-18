@@ -34,5 +34,9 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    
+        'bmkg' => [
+        'base_url' => env('BMKG_BASE_URL', 'https://api.bmkg.go.id/publik'),
+    ],
 
 ];
